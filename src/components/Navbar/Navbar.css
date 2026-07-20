@@ -1,0 +1,70 @@
+.bg-dark-custom {
+  background-color: var(--bg-navbar) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  border-bottom: var(--glass-border);
+}
+
+.brand-text {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.nav-search-form {
+  flex-grow: 0.8;
+  max-width: 450px;
+}
+
+.nav-search-input {
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+}
+
+.bg-light-custom {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  transition: var(--transition-fast);
+}
+
+.bg-light-custom:focus {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  box-shadow: none;
+  color: #fff !important;
+}
+
+.bg-light-custom::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Hover and active overrides for items */
+.hover-warning:hover {
+  color: var(--secondary-color) !important;
+  transform: scale(1.05);
+}
+
+.dropdown-menu-item {
+  color: var(--text-dark);
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: var(--transition-fast);
+}
+
+.dropdown-menu-item:hover {
+  background-color: var(--bg-light);
+  color: var(--primary-color) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .nav-search-form {
+    max-width: 100%;
+  }
+}

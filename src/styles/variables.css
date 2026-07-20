@@ -1,0 +1,57 @@
+:root {
+  /* Premium Midnight Sky Palette (Spotify/Apple Vision Pro Inspired) */
+  --bg-light: #071120;             /* Deep Midnight Blue */
+  --bg-secondary: #081A2E;         /* Dark Navy */
+  --bg-royal: #0B2240;             /* Royal Midnight Blue */
+  --bg-ocean: #102D4E;             /* Ocean Blue */
+  
+  /* Accent Glowing Colors */
+  --accent-color: #18C8FF;         /* Accent Glow Cyan */
+  --accent-purple: #7C4DFF;       /* Purple Glow */
+  --accent-cyan: #45E0FF;         /* Soft Cyan */
+  
+  /* Brand Buttons & Base */
+  --primary-color: #18C8FF;
+  --primary-hover: #45E0FF;
+  
+  /* Frosted Glass Base values (exactly as requested) */
+  --bg-card: rgba(255, 255, 255, 0.06); 
+  --bg-navbar: rgba(7, 17, 32, 0.7);
+  --bg-sidebar: rgba(8, 26, 46, 0.8);
+  --bg-footer: #071120;
+  
+  /* Text */
+  --text-light: #FFFFFF;           /* Text Primary */
+  --text-dark: #CBD5E1;            /* Text Secondary */
+  --text-muted: #94A3B8;           /* Muted Text */
+  
+  /* Status Colors */
+  --color-success: #22C55E;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+  --color-info: #45E0FF;
+
+  /* Typography */
+  --font-primary: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  /* Shadows & Glass Borders (exactly as requested) */
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 20px 60px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 30px 80px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 35px 90px rgba(0, 0, 0, 0.6);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.08);
+  --glass-glow: inset 0 1px 1px rgba(255, 255, 255, 0.05);
+
+  /* Transitions */
+  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Borders & Radius */
+  --border-color: rgba(255, 255, 255, 0.08);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 20px;               /* 20px rounded corners as requested */
+  --radius-pill: 9999px;
+}
